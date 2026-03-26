@@ -9,8 +9,22 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        navy: {
+          DEFAULT: "#05071a",
+          surface: "#111111",
+          border: "#222222",
+          light: "#1a1a1a",
+        },
+        muted: "#888888",
+        accent: "#d4a017",
+        gold: {
+          DEFAULT: "#d4a017",
+          light: "#e6b422",
+          dark: "#b8860b",
+        },
+      },
+      fontFamily: {
+        sans: ['"Inter"', "system-ui", "sans-serif"],
       },
     },
   },
