@@ -7,23 +7,23 @@ const reasons = [
   {
     title: "Grow Your Audience",
     description:
-      "Short-form is how players get discovered now. We turn your sessions into content that brings attention to your name.",
+      "Short-form content is how players differentiate themselves today. We transform your sessions and stories into compelling viral videos that attract attention and build a loyal new audience for your personal brand.",
   },
   {
-    title: "Upgrade Your Brand",
+    title: "Partnerships",
     description:
-      "Show up like a top-tier pro online: Cleaner content \u2192 stronger perception \u2192 better opportunities.",
+      "Greater visibility unlocks premium opportunities. Leveraging our extensive network with industry leaders, we connect you to high-value partnerships and open critical doors.",
   },
   {
     title: "Monetize Your Attention",
     description:
-      "We integrate subtle CTAs into your content \u2014 brands, coaching, businesses \u2014 so your poker success translates into real-world income.",
+      "We can seamlessly integrate targeted calls-to-action into your content helping promote brands, coaching, businesses, or products. Turn your audience engagement into tangible revenue streams.",
   },
 ];
 
 export default function WhyThisMatters() {
   return (
-    <section className="relative px-6 py-24">
+    <section className="relative px-6 py-14">
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/[0.02] via-transparent to-white/[0.02]" />
 
       <motion.div
@@ -40,7 +40,7 @@ export default function WhyThisMatters() {
           Why This Matters
         </motion.h2>
 
-        <div className="mt-16 grid gap-12 md:grid-cols-3 md:gap-8">
+        <div className="mt-12 grid gap-12 md:grid-cols-3 md:gap-8">
           {reasons.map((reason, i) => (
             <motion.div key={i} variants={fadeInUp}>
               <div className="mb-5 h-px w-10 bg-gradient-to-r from-white/30 to-transparent" />

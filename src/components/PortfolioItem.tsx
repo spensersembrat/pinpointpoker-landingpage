@@ -9,6 +9,7 @@ interface PortfolioItemProps {
   description: string;
   views: string;
   imageSrc: string;
+  imageClassName?: string;
 }
 
 export default function PortfolioItem({
@@ -16,6 +17,7 @@ export default function PortfolioItem({
   description,
   views,
   imageSrc,
+  imageClassName = "object-cover",
 }: PortfolioItemProps) {
   return (
     <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
@@ -36,8 +38,8 @@ export default function PortfolioItem({
         whileInView="visible"
         viewport={{ once: true, amount: 0.3 }}
       >
-        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-          <Image src={imageSrc} alt={name} fill className="object-cover" />
+        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-black">
+          <Image src={imageSrc} alt={name} fill className={imageClassName} />
         </div>
       </motion.div>
     </div>

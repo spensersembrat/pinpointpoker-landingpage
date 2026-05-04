@@ -6,9 +6,9 @@ import { staggerContainer, fadeInUp } from "@/lib/animations";
 
 export default function CTASection() {
   return (
-    <section className="relative overflow-hidden px-6 py-24">
+    <section className="relative overflow-hidden px-6 py-20">
       <div
-        className="pointer-events-none absolute bottom-0 right-0 top-0 w-1/2"
+        className="pointer-events-none absolute inset-0 z-0"
         style={{
           backgroundImage: "url('/shapes/BG-img3.webp')",
           backgroundRepeat: "no-repeat",
@@ -21,40 +21,21 @@ export default function CTASection() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.3 }}
-        className="mx-auto max-w-6xl"
+        className="relative z-10 mx-auto max-w-6xl text-center"
       >
         <motion.h2
           variants={fadeInUp}
           className="text-4xl font-bold leading-tight tracking-tight text-white md:text-5xl lg:text-6xl"
         >
-          Show up bigger.
-          <br />
-          Grow faster.
+          Ready to elevate your content &amp; brand?
         </motion.h2>
 
-        <motion.p
-          variants={fadeInUp}
-          className="mt-4 max-w-lg text-sm leading-relaxed text-muted"
-        >
-          Turn your poker into content that works for you.
-          Start your first batch today.
-        </motion.p>
-
-        <motion.div
-          variants={fadeInUp}
-          className="mt-10 flex flex-col gap-3 sm:flex-row"
-        >
+        <motion.div variants={fadeInUp} className="mt-10">
           <Link
             href="/contact/"
-            className="inline-block rounded-full border border-white/[0.1] bg-white/[0.06] px-8 py-3.5 text-sm font-semibold text-white shadow-[0_0_20px_rgba(150,160,255,0.12)] backdrop-blur-md transition-all hover:bg-white/[0.1] hover:shadow-[0_0_30px_rgba(150,160,255,0.2)]"
+            className="inline-block rounded-full bg-white px-12 py-5 text-lg font-semibold text-black transition-all hover:bg-white/90 hover:scale-[1.02]"
           >
-            Get Started
-          </Link>
-          <Link
-            href="/contact/"
-            className="inline-block rounded-full border border-white/[0.08] px-8 py-3.5 text-sm font-medium text-muted transition-colors hover:text-white"
-          >
-            Book A Call
+            Work With Us
           </Link>
         </motion.div>
       </motion.div>

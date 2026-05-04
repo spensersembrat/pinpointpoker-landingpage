@@ -4,10 +4,41 @@ import TopHeader from "@/components/TopHeader";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
+const siteTitle =
+  "PinPoint Poker | Turn Your Poker Hands Into Viral Content";
+const siteDescription =
+  "PinPoint Poker transforms your best poker moments into high-retention clips for TikTok, Reels, and YouTube Shorts. Trusted by high-stakes players.";
+
+/** Dedicated image for Open Graph / link previews. */
+const ogImage = "/img/social.jpg";
+
 export const metadata: Metadata = {
-  title: "PinPoint Poker | Turn Your Poker Hands Into Viral Content",
-  description:
-    "PinPoint Poker transforms your best poker moments into high-retention clips for TikTok, Reels, and YouTube Shorts. Trusted by high-stakes players.",
+  /** Use www — apex redirects HTML but static asset paths can 404; crawlers need resolvable og:image URLs. */
+  metadataBase: new URL("https://www.pinpointpoker.com"),
+  title: siteTitle,
+  description: siteDescription,
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    url: "/",
+    siteName: "PinPoint Poker",
+    type: "website",
+    locale: "en_US",
+    images: [
+      {
+        url: ogImage,
+        width: 1200,
+        height: 630,
+        alt: "PinPoint Poker",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: [ogImage],
+  },
 };
 
 export default function RootLayout({

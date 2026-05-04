@@ -11,12 +11,12 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Testimonials />
       <VideoShowcase />
       {/* <AboutUs /> */}
       {/* <RecentWorks /> */}
       <Services />
       <WhyThisMatters />
-      <Testimonials />
       <CTASection />
     </>
   );

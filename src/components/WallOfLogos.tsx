@@ -10,12 +10,11 @@ interface LogoItem {
 }
 
 const logos: LogoItem[] = [
-  { src: "/logos/pokercoaching.png", alt: "Poker Coaching" },
-  { src: "/logos/somuchpoker.png", alt: "So Much Poker" },
-  { src: "/logos/the-lodge.png", alt: "The Lodge" },
-  { src: "/logos/triton.png", alt: "Triton" },
   { src: "/logos/wpt.png", alt: "WPT" },
-  { src: "/logos/GG.png", alt: "GG" },
+  { src: "/logos/GG.png", alt: "GGPoker" },
+  { src: "/logos/pokercoaching.png", alt: "Poker Coaching" },
+  { src: "/logos/the-lodge.png", alt: "The Lodge" },
+  { src: "/logos/somuchpoker.png", alt: "So Much Poker" },
 ];
 
 export default function WallOfLogos() {
@@ -25,7 +24,7 @@ export default function WallOfLogos() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
-      className="flex min-w-0 flex-wrap items-center justify-center gap-6 py-8 sm:gap-14"
+      className="flex min-w-0 flex-wrap items-center justify-center gap-6 py-6 sm:gap-14"
     >
       {logos.map((logo, i) => (
         <motion.div

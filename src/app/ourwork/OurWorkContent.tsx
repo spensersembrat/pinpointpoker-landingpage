@@ -10,9 +10,10 @@ import { staggerContainer, fadeInUp } from "@/lib/animations";
 const garrettItem = {
   name: "Garrett Adelstein",
   description:
-    "Nearly 200 videos produced, transforming Garrett's hand histories into attention-grabbing shorts with a strong opening hook that appeals to a wide audience.",
+    "Over 200 videos produced, transforming Garrett's hand histories & stories into attention-grabbing shorts with a strong opening hook that appeals to a wide audience.",
   views: "50,000,000+ views",
-  imageSrc: "/img/2.jpg",
+  imageSrc: "/img/11.jpg",
+  imageClassName: "object-contain object-center",
 };
 
 export default function OurWorkContent() {
@@ -36,8 +37,8 @@ export default function OurWorkContent() {
             className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-muted"
           >
             That&apos;s why players like Garrett Adelstein have trusted us to
-            transform their hand histories into attention-grabbing shorts. See
-            some of our work below.
+            transform their hand histories and stories into attention-grabbing
+            shorts.
           </motion.p>
           <motion.p variants={fadeInUp} className="mt-4 text-sm">
             <span className="flex items-center justify-center gap-2">
@@ -79,11 +80,11 @@ export default function OurWorkContent() {
             variants={fadeInUp}
             className="text-xl leading-relaxed text-white/90 md:text-2xl"
           >
-            &ldquo;PinPoint Poker have created nearly 200 videos for me,
-            transforming hand histories into attention-grabbing shorts with
-            excellent results. They don&apos;t just edit — they turn it into
-            fresh, clever content with strong hooks that appeal to a wide
-            audience. For anyone wanting a hands-off approach, I give
+            &ldquo;PinPoint Poker have created over 200 videos for me,
+            transforming hand histories and stories into attention-grabbing
+            shorts with excellent results. They don&apos;t just edit — they
+            turn videos into fresh, clever content with strong hooks that appeal
+            to a wide audience. For anyone wanting a hands-off approach, I give
             PinPoint Poker my highest recommendation.&rdquo;
           </motion.blockquote>
 
@@ -91,12 +92,12 @@ export default function OurWorkContent() {
             variants={fadeInUp}
             className="mt-10 flex flex-col items-center gap-4"
           >
-            <div className="relative h-32 w-32 overflow-hidden rounded-full ring-2 ring-white/10">
+            <div className="relative h-48 w-48 overflow-hidden rounded-full ring-2 ring-white/10">
               <Image
-                src="/img/9.jpg"
+                src="/img/11.jpg"
                 alt="Garrett Adelstein"
                 fill
-                className="object-cover"
+                className="object-cover object-[center_15%]"
               />
             </div>
             <div className="text-center">
@@ -114,46 +115,27 @@ export default function OurWorkContent() {
       </section>
 
       {/* CTA without background image */}
-      <section className="px-6 py-24">
+      <section className="px-6 py-20">
         <motion.div
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.3 }}
-          className="mx-auto max-w-6xl"
+          className="mx-auto max-w-6xl text-center"
         >
           <motion.h2
             variants={fadeInUp}
             className="text-4xl font-bold leading-tight tracking-tight text-white md:text-5xl lg:text-6xl"
           >
-            Show up bigger.
-            <br />
-            Grow faster.
+            Ready to elevate your content &amp; brand?
           </motion.h2>
 
-          <motion.p
-            variants={fadeInUp}
-            className="mt-4 max-w-lg text-sm leading-relaxed text-muted"
-          >
-            Turn your poker into content that works for you.
-            Start your first batch today.
-          </motion.p>
-
-          <motion.div
-            variants={fadeInUp}
-            className="mt-10 flex flex-col gap-3 sm:flex-row"
-          >
+          <motion.div variants={fadeInUp} className="mt-10">
             <Link
               href="/contact/"
-              className="inline-block rounded-full border border-white/[0.1] bg-white/[0.06] px-8 py-3.5 text-sm font-semibold text-white shadow-[0_0_20px_rgba(150,160,255,0.12)] backdrop-blur-md transition-all hover:bg-white/[0.1] hover:shadow-[0_0_30px_rgba(150,160,255,0.2)]"
+              className="inline-block rounded-full bg-white px-12 py-5 text-lg font-semibold text-black transition-all hover:bg-white/90 hover:scale-[1.02]"
             >
-              Get Started
-            </Link>
-            <Link
-              href="/contact/"
-              className="inline-block rounded-full border border-white/[0.08] px-8 py-3.5 text-sm font-medium text-muted transition-colors hover:text-white"
-            >
-              Book A Call
+              Work With Us
             </Link>
           </motion.div>
         </motion.div>

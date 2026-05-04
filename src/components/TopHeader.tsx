@@ -35,7 +35,7 @@ export default function TopHeader() {
           href="/contact/"
           className="rounded-xl border border-white/[0.1] bg-white/[0.06] px-5 py-2 text-sm font-medium text-white/80 transition-colors hover:bg-white/[0.1] hover:text-white"
         >
-          Get in Touch
+          Work With Us
         </Link>
       </div>
     </motion.header>

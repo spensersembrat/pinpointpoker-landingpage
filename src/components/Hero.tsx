@@ -16,7 +16,6 @@ export default function Hero() {
         backgroundPosition: "center",
       }}
     >
-      {/* Light rays from top-right corner - contain:paint clips blur overflow */}
       <div
         className="pointer-events-none absolute inset-0 overflow-hidden [contain:paint]"
       >
@@ -50,7 +49,7 @@ export default function Hero() {
           variants={fadeInUp}
           className="text-3xl font-bold leading-[1.1] tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
         >
-          We Turn Poker Hands Into Viral Short-Form Content
+          We Turn Poker Hands &amp; Stories Into Viral Short-Form Content
         </motion.h1>
 
         <motion.p
@@ -58,8 +57,9 @@ export default function Hero() {
           className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted md:text-lg"
         >
           We transform your best moments into high-retention clips built for
-          TikTok, Instagram Reels, and YouTube Shorts. Trusted by high-stakes
-          players. Built by poker players. Designed to grow your audience.
+          Instagram Reels, YouTube Shorts, Facebook Videos &amp; TikTok. Trusted
+          by high-stakes players. Built by poker players. Designed to grow your
+          audience and brand.
         </motion.p>
 
         <motion.div
@@ -85,7 +85,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.6 }}
-        className="relative mt-20 w-full max-w-4xl"
+        className="relative mt-8 w-full max-w-4xl"
       >
         <p className="text-center text-xs font-medium uppercase tracking-widest text-muted">
           Trusted by <span className="font-bold text-white/60">Garrett Adelstein</span> and:

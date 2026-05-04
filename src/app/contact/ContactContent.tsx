@@ -17,15 +17,16 @@ export default function ContactContent() {
           variants={fadeInUp}
           className="text-3xl font-bold tracking-tight text-white md:text-5xl"
         >
-          Let&apos;s Start Building
+          Work With Us
         </motion.h1>
 
         <motion.p
           variants={fadeInUp}
           className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-muted"
         >
-          We turn your biggest poker hands into viral short-form content. Tell
-          us about your brand and we&apos;ll show you what we can do.
+          We turn your biggest poker hands and stories into viral short-form
+          content. Tell us about you and your brand and we&apos;ll show you what
+          we can do.
         </motion.p>
 
         <motion.p variants={fadeInUp} className="mt-4">
@@ -36,6 +37,36 @@ export default function ContactContent() {
             oliver@pinpointpoker.com
           </a>
         </motion.p>
+
+        <motion.div
+          variants={fadeInUp}
+          className="mt-5 flex items-center justify-center gap-5"
+        >
+          <a
+            href="https://instagram.com/oliverbiles"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center gap-2 text-sm text-muted transition-colors hover:text-white"
+          >
+            <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="5" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+            <span>oliverbiles</span>
+          </a>
+          <a
+            href="https://x.com/oliverbiles"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center gap-2 text-sm text-muted transition-colors hover:text-white"
+          >
+            <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+            <span>oliverbiles</span>
+          </a>
+        </motion.div>
       </motion.div>
 
       <div className="mt-12">
